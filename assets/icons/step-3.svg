@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 50" clip-path="url(#clip0_0_12)">
+<rect id="Rectangle 36" x="0.799927" y="1" width="48" height="48" rx="7" stroke-width="2" stroke="#D8D8D8"/>
+<path id="Arrow 4" d="M26.2999 14C26.2999 13.1716 25.6284 12.5 24.7999 12.5C23.9715 12.5 23.2999 13.1716 23.2999 14L24.7999 14L26.2999 14ZM24.7999 14L23.2999 14L23.2999 35L24.7999 35L26.2999 35L26.2999 14L24.7999 14ZM23.7393 36.0607C24.3251 36.6464 25.2748 36.6464 25.8606 36.0607L35.4065 26.5147C35.9923 25.9289 35.9923 24.9792 35.4065 24.3934C34.8207 23.8076 33.871 23.8076 33.2852 24.3934L24.7999 32.8787L16.3146 24.3934C15.7289 23.8076 14.7791 23.8076 14.1933 24.3934C13.6075 24.9792 13.6075 25.9289 14.1933 26.5147L23.7393 36.0607Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_12">
+<rect width="50" height="50" fill="white"/>
+</clipPath>
+</defs>
+</svg>

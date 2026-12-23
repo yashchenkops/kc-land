@@ -1,0 +1,46 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="250" height="250" viewBox="0 0 250 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Blick_1" filter="url(#filter0_n_0_26)">
+<g id="Union" filter="url(#filter1_f_0_26)">
+<path d="M211.007 43.9961C211.007 43.9961 133.686 122.793 129.38 125.259C132.507 127.154 180.211 180.429 180.211 180.429C180.211 180.429 128.079 129.702 124.942 127.8C120.326 130.442 30.9073 214.09 30.9073 214.09C30.9073 214.09 116.019 127.819 120.624 125.183C117.135 123.068 60.1413 60.3613 60.1413 60.3613C60.1413 60.3613 121.563 120.52 125.063 122.642C129.38 120.17 211.007 43.9961 211.007 43.9961Z" fill="url(#paint0_radial_0_26)"/>
+</g>
+<g id="Union_2" filter="url(#filter2_f_0_26)">
+<path d="M125.456 28.6894C125.456 28.6894 127.13 117.365 127.022 122.978C131.669 122.932 187.925 125.192 187.925 125.192C187.925 125.192 131.573 128.718 126.91 128.765C126.793 134.782 121.9 232.266 121.9 232.266C121.9 232.266 120.376 134.832 120.492 128.829C115.306 128.881 48.3711 126.741 48.3711 126.741C48.3711 126.741 115.402 123.095 120.604 123.043C120.713 117.415 125.456 28.6894 125.456 28.6894Z" fill="url(#paint1_radial_0_26)"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_n_0_26" x="0" y="0" width="250" height="250" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="2.9680001735687256 2.9680001735687256" stitchTiles="stitch" numOctaves="3" result="noise" seed="2892" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="shape" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="rgba(0, 0, 0, 0.25)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect1_noise_0_26">
+<feMergeNode in="shape" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+<filter id="filter1_f_0_26" x="26.1229" y="39.2118" width="189.668" height="179.663" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2.39218" result="effect1_foregroundBlur_0_26"/>
+</filter>
+<filter id="filter2_f_0_26" x="43.5867" y="23.905" width="149.123" height="213.145" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2.39218" result="effect1_foregroundBlur_0_26"/>
+</filter>
+<radialGradient id="paint0_radial_0_26" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(121.294 121.631) rotate(132.223) scale(127.849 45.1651)">
+<stop stop-color="#E4E4E4"/>
+<stop offset="1" stop-color="#E4E4E4" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint1_radial_0_26" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(117.259 121.625) rotate(-17.049) scale(61.6868 58.5234)">
+<stop stop-color="#E4E4E4"/>
+<stop offset="1" stop-color="#E4E4E4" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
